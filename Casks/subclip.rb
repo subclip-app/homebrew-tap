@@ -1,6 +1,6 @@
 cask "subclip" do
-  version "1.0.72"
-  sha256 "7fcc78a0d4bbde67c03658671ddd15d2c5911c68c7f0c3119f6c6e49b5135f07"
+  version "1.0.73"
+  sha256 "a4d55e8101310e42d5b96c104ed7bd15cd83d4e3369632e03c19167c87a751f4"
 
   url "https://subclipweb.subclip.app/desktop/ai-video-editor/releases/#{version}/AI-Video-Editor-by-Subclip-#{version}-arm64.dmg"
   name "AI Video Editor by Subclip"
